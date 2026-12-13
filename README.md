@@ -2,7 +2,7 @@
 
 **Offline-Capable SIGINT & Geospatial Threat Intelligence Platform**
 
-<img src="./images/img2.avif" alt="bandits Image Two">
+<img src="./images/img2.avif" alt="bandits Image Two" width="100%" height="250px">
 
 > *Turn Raw Radio Intercepts Into Actionable Geospatial Intelligence.*
 
