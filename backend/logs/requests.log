@@ -1,0 +1,108 @@
+2026-11-28 23:31:06 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3001
+ * Running on http://10.2.0.2:3001
+2026-11-28 23:31:06 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-28 23:31:06 - INFO -  * Restarting with stat
+2026-11-28 23:31:06 - WARNING -  * Debugger is active!
+2026-11-28 23:31:06 - INFO -  * Debugger PIN: 133-917-514
+2026-11-28 23:34:28 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/banditsBackend/routes/users/login/loginRoute.py', reloading
+2026-11-28 23:34:28 - INFO -  * Restarting with stat
+2026-11-28 23:34:29 - WARNING -  * Debugger is active!
+2026-11-28 23:34:29 - INFO -  * Debugger PIN: 133-917-514
+2026-11-28 23:36:24 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/banditsBackend/routes/users/login/loginRoute.py', reloading
+2026-11-28 23:36:24 - INFO -  * Restarting with stat
+2026-11-28 23:36:26 - WARNING -  * Debugger is active!
+2026-11-28 23:36:26 - INFO -  * Debugger PIN: 133-917-514
+2026-11-28 23:36:54 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3001
+ * Running on http://10.2.0.2:3001
+2026-11-28 23:36:54 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-28 23:36:54 - INFO -  * Restarting with stat
+2026-11-28 23:36:55 - WARNING -  * Debugger is active!
+2026-11-28 23:36:55 - INFO -  * Debugger PIN: 133-917-514
+2026-11-28 23:38:00 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3001
+ * Running on http://10.2.0.2:3001
+2026-11-28 23:38:00 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-28 23:38:00 - INFO -  * Restarting with stat
+2026-11-28 23:38:01 - WARNING -  * Debugger is active!
+2026-11-28 23:38:01 - INFO -  * Debugger PIN: 133-917-514
+2026-11-28 23:38:16 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3001
+ * Running on http://10.2.0.2:3001
+2026-11-28 23:38:16 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-28 23:38:16 - INFO -  * Restarting with stat
+2026-11-28 23:38:16 - WARNING -  * Debugger is active!
+2026-11-28 23:38:16 - INFO -  * Debugger PIN: 133-917-514
+2026-11-28 23:39:02 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3001
+ * Running on http://10.2.0.2:3001
+2026-11-28 23:39:02 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-28 23:39:02 - INFO -  * Restarting with stat
+2026-11-28 23:39:02 - WARNING -  * Debugger is active!
+2026-11-28 23:39:02 - INFO -  * Debugger PIN: 133-917-514
+2026-11-28 23:39:30 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3001
+ * Running on http://10.2.0.2:3001
+2026-11-28 23:39:30 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-28 23:39:30 - INFO -  * Restarting with stat
+2026-11-28 23:39:30 - WARNING -  * Debugger is active!
+2026-11-28 23:39:30 - INFO -  * Debugger PIN: 133-917-514
+2026-11-28 23:39:45 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3001
+ * Running on http://10.2.0.2:3001
+2026-11-28 23:39:45 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-28 23:39:45 - INFO -  * Restarting with stat
+2026-11-28 23:39:46 - WARNING -  * Debugger is active!
+2026-11-28 23:39:46 - INFO -  * Debugger PIN: 133-917-514
+2026-11-28 23:40:13 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://172.20.10.3:3001
+2026-11-28 23:40:13 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-28 23:40:13 - INFO -  * Restarting with stat
+2026-11-28 23:40:13 - WARNING -  * Debugger is active!
+2026-11-28 23:40:13 - INFO -  * Debugger PIN: 133-917-514
+2026-11-28 23:40:36 - INFO - Request: POST /login - IP: 172.20.10.3
+2026-11-28 23:40:36 - INFO - 172.20.10.3 - - [28/Nov/2026 23:40:36] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2026-11-28 23:42:48 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/banditsBackend/app.py', reloading
+2026-11-28 23:42:48 - INFO -  * Restarting with stat
+2026-11-28 23:42:49 - WARNING -  * Debugger is active!
+2026-11-28 23:42:49 - INFO -  * Debugger PIN: 133-917-514
+2026-11-28 23:43:17 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://172.20.10.3:3001
+2026-11-28 23:43:17 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-28 23:43:17 - INFO -  * Restarting with stat
+2026-11-28 23:43:18 - WARNING -  * Debugger is active!
+2026-11-28 23:43:18 - INFO -  * Debugger PIN: 133-917-514
+2026-11-28 23:43:22 - INFO - Request: POST /login - IP: 172.20.10.3
+2026-11-28 23:43:22 - INFO - 172.20.10.3 - - [28/Nov/2026 23:43:22] "POST /login HTTP/1.1" 200 -
+2026-11-29 00:08:34 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://172.20.10.3:3001
+2026-11-29 00:08:34 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-29 00:08:34 - INFO -  * Restarting with stat
+2026-11-29 00:08:34 - WARNING -  * Debugger is active!
+2026-11-29 00:08:34 - INFO -  * Debugger PIN: 133-917-514
+2026-11-29 00:14:49 - INFO - Request: POST /login - IP: 172.20.10.3
+2026-11-29 00:14:50 - INFO - 172.20.10.3 - - [29/Nov/2026 00:14:50] "POST /login HTTP/1.1" 200 -
+2026-11-29 00:15:42 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://172.20.10.3:3001
+2026-11-29 00:15:42 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-29 00:15:42 - INFO -  * Restarting with stat
+2026-11-29 00:15:42 - WARNING -  * Debugger is active!
+2026-11-29 00:15:42 - INFO -  * Debugger PIN: 133-917-514
+2026-11-29 00:16:19 - INFO - Request: POST /login - IP: 172.20.10.3
+2026-11-29 00:16:19 - INFO - 172.20.10.3 - - [29/Nov/2026 00:16:19] "POST /login HTTP/1.1" 200 -
+2026-12-13 19:18:16 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3001
+ * Running on http://172.20.10.4:3001
+2026-12-13 19:18:16 - INFO - [33mPress CTRL+C to quit[0m
+2026-12-13 19:18:16 - INFO -  * Restarting with stat
+2026-12-13 19:18:16 - WARNING -  * Debugger is active!
+2026-12-13 19:18:16 - INFO -  * Debugger PIN: 133-917-514
