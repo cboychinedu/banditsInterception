@@ -1,4 +1,5 @@
 // Importing the necessary modules
+import Link from 'next/link';
 import React, { Fragment, useState } from 'react';
 import { Shield, ArrowRight, Menu, X } from 'lucide-react';
 
@@ -10,7 +11,7 @@ const Navbar = () => {
     return (
         <header className="sticky top-0 z-[1050] bg-[#161B22]/95 backdrop-blur-sm border-b border-[#2A313C] w-full">
             <div className="h-16 px-4 sm:px-6 flex items-center justify-between gap-2 sm:gap-4 max-w-[1440px] mx-auto">
-                <a href="#top" className="flex items-center gap-2 min-w-0 shrink">
+                <Link href="/" className="flex items-center gap-2 min-w-0 shrink">
                     <span className="inline-flex items-center justify-center w-8 h-8 shrink-0 rounded bg-[#00354A] border border-[#38BDF8] text-[#38BDF8]">
                         <Shield className="w-[18px] h-[18px]" aria-hidden="true" />
                     </span>
@@ -20,53 +21,53 @@ const Navbar = () => {
                     >
                         Operational Command
                     </span>
-                </a>
+                </Link>
 
                 <nav aria-label="Landing sections" className="hidden lg:flex items-center gap-6 shrink-0">
-                    <a
-                        href="#capabilities"
+                    <Link
+                        href="/#capabilities"
                         data-design-text-token="title-sm"
                         className="font-sans text-[13px] leading-[18px] font-semibold text-[#8B949E] hover:text-[#F0F6FC] transition-colors duration-100 ease-out"
                     >
                         Capabilities
-                    </a>
-                    <a
-                        href="#pipeline"
+                    </Link>
+                    <Link
+                        href="/#pipeline"
                         data-design-text-token="title-sm"
                         className="font-sans text-[13px] leading-[18px] font-semibold text-[#8B949E] hover:text-[#F0F6FC] transition-colors duration-100 ease-out"
                     >
                         AI Pipeline
-                    </a>
-                    <a
-                        href="#architecture"
+                    </Link>
+                    <Link
+                        href="/#architecture"
                         data-design-text-token="title-sm"
                         className="font-sans text-[13px] leading-[18px] font-semibold text-[#8B949E] hover:text-[#F0F6FC] transition-colors duration-100 ease-out"
                     >
                         Architecture
-                    </a>
-                    <a
-                        href="#deployment"
+                    </Link>
+                    <Link
+                        href="/#deployment"
                         data-design-text-token="title-sm"
                         className="font-sans text-[13px] leading-[18px] font-semibold text-[#8B949E] hover:text-[#F0F6FC] transition-colors duration-100 ease-out"
                     >
                         Deployment
-                    </a>
+                    </Link>
                 </nav>
 
                 <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-                    <a
-                        href="../audio-feeds/AudioFeeds.html"
+                    <Link
+                        href="/register"
                         className="hidden sm:inline-flex items-center justify-center px-3 py-2 rounded bg-transparent text-[#F0F6FC] border border-[#2A313C] hover:bg-[#1E242D] font-sans text-[11px] leading-[14px] tracking-[0.4px] font-semibold transition-colors duration-100 ease-out whitespace-nowrap"
                     >
                         <span data-design-text-token="label-md">Register Here</span>
-                    </a>
-                    <a
-                        href="../bandit-map/BanditMap.html"
+                    </Link>
+                    <Link
+                        href="#"
                         className="inline-flex items-center justify-center gap-1 px-2.5 sm:px-3 py-2 rounded bg-[#38BDF8] text-[#001E2C] hover:bg-[#C4E7FF] font-sans text-[11px] leading-[14px] tracking-[0.4px] font-semibold transition-colors duration-100 ease-out whitespace-nowrap"
                     >
                         <span data-design-text-token="label-md">Login Here</span>
                         <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4" aria-hidden="true" />
-                    </a>
+                    </Link>
 
                     {/* Mobile menu toggle */}
                     <button
@@ -89,48 +90,48 @@ const Navbar = () => {
             {mobileMenuOpen && (
                 <div className="lg:hidden bg-[#161B22] border-t border-[#2A313C] px-4 sm:px-6 py-4 space-y-3">
                     <nav aria-label="Mobile landing sections" className="flex flex-col space-y-2.5">
-                        <a
-                            href="#capabilities"
+                        <Link
+                            href="/#capabilities"
                             onClick={() => setMobileMenuOpen(false)}
                             data-design-text-token="title-sm"
                             className="font-sans text-[13px] leading-[18px] font-semibold text-[#8B949E] hover:text-[#F0F6FC] py-1 transition-colors"
                         >
                             Capabilities
-                        </a>
-                        <a
-                            href="#pipeline"
+                        </Link>
+                        <Link
+                            href="/#pipeline"
                             onClick={() => setMobileMenuOpen(false)}
                             data-design-text-token="title-sm"
                             className="font-sans text-[13px] leading-[18px] font-semibold text-[#8B949E] hover:text-[#F0F6FC] py-1 transition-colors"
                         >
                             AI Pipeline
-                        </a>
-                        <a
-                            href="#architecture"
+                        </Link>
+                        <Link
+                            href="/#architecture"
                             onClick={() => setMobileMenuOpen(false)}
                             data-design-text-token="title-sm"
                             className="font-sans text-[13px] leading-[18px] font-semibold text-[#8B949E] hover:text-[#F0F6FC] py-1 transition-colors"
                         >
                             Architecture
-                        </a>
-                        <a
-                            href="#deployment"
+                        </Link>
+                        <Link
+                            href="/#deployment"
                             onClick={() => setMobileMenuOpen(false)}
                             data-design-text-token="title-sm"
                             className="font-sans text-[13px] leading-[18px] font-semibold text-[#8B949E] hover:text-[#F0F6FC] py-1 transition-colors"
                         >
                             Deployment
-                        </a>
+                        </Link>
                     </nav>
 
                     <div className="pt-2 border-t border-[#2A313C] sm:hidden">
-                        <a
-                            href="../audio-feeds/AudioFeeds.html"
+                        <Link
+                            href="/register"
                             onClick={() => setMobileMenuOpen(false)}
                             className="w-full inline-flex items-center justify-center px-3 py-2.5 rounded bg-transparent text-[#F0F6FC] border border-[#2A313C] hover:bg-[#1E242D] font-sans text-[11px] leading-[14px] tracking-[0.4px] font-semibold transition-colors"
                         >
                             <span data-design-text-token="label-md">Register Here</span>
-                        </a>
+                        </Link>
                     </div>
                 </div>
             )}

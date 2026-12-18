@@ -1,3 +1,5 @@
+"use client"; 
+
 // Importing the necessary modules 
 import "leaflet/dist/leaflet.css";
 import 'leaflet-defaulticon-compatibility';

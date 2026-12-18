@@ -4,8 +4,9 @@ const nextConfig: NextConfig = {
   /* config options here */
   allowedDevOrigins: ["172.20.10.4"],
   devIndicators: false,
-  cacheComponents: true,
-  partialPrefetching: true,
+  cacheComponents: false,
+  reactStrictMode: false,
+  partialPrefetching: false,
   reactCompiler: true,
   images: {
     remotePatterns: [

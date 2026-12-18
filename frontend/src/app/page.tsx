@@ -126,7 +126,7 @@ const LandingPage = () => {
         </section>
 
         {/* Adding the core Capabilities main section  */}
-        <section className="mb-16 lg:mb-[120px]">
+        <section id="capabilities" className="mb-16 lg:mb-[120px] h-fit">
           {/* Core Capabilities section  */}
           <section className="mb-[25px]">
             <div>
@@ -142,7 +142,7 @@ const LandingPage = () => {
           </section>
 
           {/* Core Capabilities modal dispaly boxes */}
-          <section className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-[15px]">
+          <section id="pipeline" className="h-fit grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-[15px]">
             {/* Live Geospital Threat mapping */}
             <UnifiedFieldAndSignalsIntelligence
               value="red"
@@ -175,7 +175,7 @@ const LandingPage = () => {
         </section>
 
         {/* Adding the Raw RF Signal to tactical alert section */}
-        <section className="mb-16 lg:mb-[120px]">
+        <section className="mb-16 lg:mb-[120px]" id="architecture">
           {/* Adding the header section */}
           <section className="mb-[25px]">
             <div>
@@ -280,7 +280,7 @@ const LandingPage = () => {
         </section>
 
         {/* Adding the built for Sovereign Field Ops or Hybrid Cloud */}
-        <section className="mb-[30px]">
+        <section className="mb-[30px]" id="deployment">
            {/* Adding the header div  */}
            <section> 
             <div> 
