@@ -12,7 +12,7 @@ const Footer = () => {
                     <Shield className="w-[18px] h-[18px]" aria-hidden="true" />
                 </div>
                 <div> 
-                    <h1> Operational Command </h1>
+                    <h1 className="text-[#697078]"> Operational Command </h1>
                 </div>
                 <div> 
                     <h1 className="text-[#697078] mr-[20px]"> - SIGINT & GEOSPATIAL THREAT INTELLIGENCE </h1>

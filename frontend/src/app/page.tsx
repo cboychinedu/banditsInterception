@@ -324,7 +324,7 @@ const LandingPage = () => {
           <div className='lg:flex lg:flex-row lg:justify-between grid grid-rows-2'>
             <div> 
               <h2 className="font-bold text-2xl sm:text-[32px] font-semibold leading-tight my-1"> Ready to Deploy Operational Command?</h2>
-              <p className="text-[#8b939e] text-xs sm:text-[13px] leading-relaxed break-words"> Launch the live tactical console or review the full architecture specification 
+              <p className="text-[#8b939e] w-[80%] text-xs sm:text-[13px] leading-relaxed break-words lg:w-[80%]"> Launch the live tactical console or review the full architecture specification 
                 for your command center. 
               </p>
             </div>
