@@ -30,7 +30,7 @@ const Register = () => {
                         {/* Adding the inner main section */}
                         <section className="p-6.25 border rounded-md border-[#2a323c] h-fit w-[40%] lg:w-[40%] md:w-[40%] w-full bg-[#161b21]">
                             <div className="flex flex-row items-center justify-between mb-[20px]">
-                                <h2> CLEARANCE ENROLLMENT </h2>
+                                <h2 className="text-[#2e8cb8] font-semibold"> CLEARANCE ENROLLMENT </h2>
                                 <span className="text-[#8B949E]"> LEVEL L4 </span>
                             </div>
                             <div>
