@@ -1,0 +1,10 @@
+flask
+flask_cors
+bcrypt
+python-dotenv 
+flask-socketio
+Flask-Limiter
+"Flask[async]"
+"Flask-Limiter[mongodb"
+PyJWT
+psycopg2

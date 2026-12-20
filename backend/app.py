@@ -7,6 +7,7 @@ from flask_cors import CORS
 from datetime import timedelta
 from dotenv import load_dotenv, find_dotenv
 from socketModule.socketModule import socketio
+from middleware.rateLimiter.rateLimiter import limiter
 from logFormatter.logFormatter import YellowConsoleFormatter
 from flask import Flask, url_for, session, request, redirect, jsonify 
 
@@ -21,7 +22,7 @@ app = Flask(__name__, static_folder=None, template_folder=None)
 app.url_map.strict_slashes = False 
 app.config["TEMPLATES_AUTO_RELOAD"] = True 
 app.config['SEND_FILE_MAX_AGE_DEFAULT'] = 0
-app.secret_key = os.getenv("SECRET_KEY")
+app.secret_key = os.getenv("secretKey")
 app.permanent_session_lifetime = timedelta(days=10)
 
 # Enable CORS configuration 
@@ -113,9 +114,24 @@ def dated_url_for(endpoint, **values):
 def override_url_for():
     return dict(url_for=dated_url_for) 
 
+# Return an error message if the limit is exceeded 
+@app.errorhandler(429)
+def rateLimitHandler(error): 
+    # Building the error message 
+    errorMessage = {
+        "status": "error",
+        "message": "Rate limit exceeded.", 
+        "statusCode": 429
+    }
+
+    # Sending the error message 
+    return jsonify(errorMessage), 429; 
+
+# Initialize the limiter with the app 
+limiter.init_app(app)
+
 # Registering the blueprint for normal users 
 app.register_blueprint(users, url_prefix="/")
-
 
 # Running the backend server 
 if __name__ == "__main__": 
