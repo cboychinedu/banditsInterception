@@ -4,6 +4,8 @@
 
 <img src="./images/img2.avif" alt="bandits Image Two" width="100%" height="400px">
 
+<img src="./images/Bandits Map.png" alt="bandits Image One" width="100%" height="400px">
+
 > *Turn Raw Radio Intercepts Into Actionable Geospatial Intelligence.*
 
 Bandits Operational Command is an AI-powered signals intelligence (SIGINT) and geospatial threat monitoring platform engineered to intercept, transcribe, and decode regional bandits VHF/UHF radio communications in real time. Built for high-stakes tactical environments, it converts noisy, low-resource dialect chatter into structured, schema-validated JSON threat intelligence plotted directly onto a unified command map.
