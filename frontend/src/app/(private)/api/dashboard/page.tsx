@@ -13,7 +13,7 @@ const Dashboard = () => {
             {/* Adding the navbar */}
             <Navbar /> 
 
-            <main> 
+            <main className="h-screen text-white p-7.5"> 
                 <p> Dashboard Page </p>
             </main>
 

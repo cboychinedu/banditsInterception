@@ -24,7 +24,7 @@ const Footer = () => {
                 <Link href="#" className='hover:text-[#b6b6b6]'> Audio Feeds </Link>
                 <Link href="#" className='hover:text-[#b6b6b6]'> Alerts </Link>
                 <Link href="#" className='hover:text-[#b6b6b6]'> Reports </Link>
-                <Link href="#" className="text-[#38bdf8]"> Operator Sign In </Link>
+                <Link href="/login" className="text-[#38bdf8]"> Operator Sign In </Link>
             </div>
 
         </footer>

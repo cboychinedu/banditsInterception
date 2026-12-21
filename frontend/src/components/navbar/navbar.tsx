@@ -46,7 +46,7 @@ const Navbar = () => {
       Cookies.remove("banditAppCookie");
     }
     setIsLoggedIn(false);
-    setTimeout(() => router.push("/login"), 300);
+    setTimeout(() => {router.push("/login"); location.reload();}, 300);
   };
 
   // Dispatches actions selected from the custom operator menu
@@ -199,7 +199,7 @@ const Navbar = () => {
             <div className="flex flex-row items-center justify-center gap-2">
               {/* Live status indicator */}
               <Link
-                href="#"
+                href="/api/dashboard"
                 className="flex flex-row items-center justify-center gap-2 rounded-[6px] border border-[#2a323c] p-2 px-[10px]"
               >
                 <span className="h-1.5 w-1.5 rounded-full bg-[#37b5ed]" />

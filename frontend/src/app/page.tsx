@@ -6,6 +6,7 @@ import Navbar from '@/components/navbar/navbar';
 import Footer from '@/components/footer/footer';
 import { Target, Download } from 'lucide-react';
 import dynamic from 'next/dynamic';
+import Link from 'next/link';
 import SovereignHybridCloud from '@/components/landingPage/sovereignDisplay/sovereignDisplay';
 import RawRfSignalSteps from '@/components/landingPage/rfSignalSteps/rfSignalSteps';
 import { AudioStreamDisplay } from '@/components/landingPage/audioDisplay/fakeAudioDisplay';
@@ -53,7 +54,7 @@ const LandingPage = () => {
               {/* Primary CTA Button */}
               <button className="flex justify-center sm:justify-start items-center bg-[#38bdf8] p-3 px-4 rounded-[5px] text-black font-medium cursor-pointer transition-all duration-200 ease-out hover:bg-[#7dd3fc] hover:-translate-y-0.5 hover:shadow-[0_0_20px_rgba(56,189,248,0.45)] active:translate-y-0 active:scale-95">
                 <Target className="shrink-0" />
-                <span className="ml-[7px]"> Open Command Dashboard </span>
+                <Link href="/api/dashboard" className="ml-[7px]"> Open Command Dashboard </Link>
               </button>
 
               {/* Secondary Button */}
@@ -331,7 +332,7 @@ const LandingPage = () => {
             <div className='grid grid-rows-1 lg:flex lg:justify-between lg:flex-row items-center gap-4'> 
               <div> 
                 <button className='w-full flex justify-center gap-3 sm:justify-center items-center bg-[#38bdf8] p-3 px-4 rounded-[5px] text-black font-medium cursor-pointer transition-all duration-200 ease-out hover:bg-[#7dd3fc] hover:-translate-y-0.5 hover:shadow-[0_0_20px_rgba(56,189,248,0.45)] active:translate-y-0 active:scale-95'> 
-                  <span className="lg:text-[13px] text-[12px]">Launch Command Console</span> 
+                  <Link href="/api/dashboard" className="lg:text-[13px] text-[12px]">Launch Command Console</Link> 
                   <Target className="shrink-0" />
                 </button>
               </div>
